@@ -1,0 +1,69 @@
+# Git
+.git/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node (if any tooling pulls it in)
+node_modules/
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+
+# Editor / swap files
+*.swp
+*.swo
+*~
+
+# Harbor benchmark run outputs (created at runtime; not needed to install or run)
+jobs/
+jobs_new/
+reports/
+
+# Harbor runtime artifacts (logs, locks, archives)
+*.log
+*.zip
+*.tar.gz
+dist.tar.gz
+**/lock.json
+**/orchestrator.lock
+**/orchestrator.pid
+**/merged.marker
+**/started.marker
+
+# Local IDE / tooling
+.idea/
+.vscode/
+*.code-workspace
+
+# Benchmark-specific scripts (kept locally, not published)
+docs/THANOS_AUTOMATION_PLAN.md
+scripts/*
+!scripts/bake-strands-into-dockerfiles.py
+!scripts/check-harbor-job.py
+!scripts/create-rerun-job.py
+!scripts/harbor_job_lib.py
+!scripts/merge-rerun.py
+!scripts/patch-terminal-bench-for-strands.py
+!scripts/run-fast.sh
+!scripts/run-harbor-orchestrator.py
+!scripts/run-harbor-orchestrator.sh
+!scripts/run-job-resume.sh

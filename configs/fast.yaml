@@ -1,0 +1,7 @@
+# Fast iteration defaults for harbor-strands.
+# Use: harbor run -c configs/fast.yaml -p /path/to/task ...
+#
+# - Keeps task Docker images (hb__<task>) between runs (no --rmi all).
+environment:
+  force_build: false
+  delete: false
